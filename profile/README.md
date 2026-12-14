@@ -1,10 +1,10 @@
-[![BBK Linux · 像素山谷里的学习机与企鹅](https://raw.githubusercontent.com/BBK-Linux/bbk-linux.github.io/main/assets/valley.webp)](https://bbk-linux.github.io/)
+[![BBK Linux · 像素山谷里的学习机与企鹅](https://raw.githubusercontent.com/BBKLinux/bbklinux.github.io/main/assets/valley.webp)](https://bbklinux.github.io/)
 
 # BBK Linux
 
 让步步高学习机跑上 Linux。我们从 **步步高 9588 的君正 JZ4730 版本**开始，尝试从原系统加载内核，在内存中启动 Linux，观察第一个用户程序能否运行。
 
-**[访问官网](https://bbk-linux.github.io/)**　·　[移植计划](https://bbk-linux.github.io/#devices)　·　[提交真机记录](https://github.com/BBK-Linux/bbk-linux.github.io/issues/new?template=device.yml)　·　[支持项目](https://bbk-linux.github.io/#support)
+**[访问官网](https://bbklinux.github.io/)**　·　[移植计划](https://bbklinux.github.io/#devices)　·　[提交真机记录](https://github.com/BBKLinux/bbklinux.github.io/issues/new?template=device.yml)　·　[支持项目](https://bbklinux.github.io/#support)
 
 ### 手边有一台 9588？
 
@@ -20,4 +20,4 @@
 
 ---
 
-**[BBK Linux in English](https://bbk-linux.github.io/?lang=en)** · An independent community effort to bring Linux to BBK learning handhelds, starting with the JZ4730 variant of the 9588. Unaffiliated with BBK.
+**[BBK Linux in English](https://bbklinux.github.io/?lang=en)** · An independent community effort to bring Linux to BBK learning handhelds, starting with the JZ4730 variant of the 9588. Unaffiliated with BBK.
