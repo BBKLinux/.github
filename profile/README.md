@@ -2,13 +2,15 @@
 
 # BBK Linux
 
-让步步高学习机跑上 Linux。我们从 **步步高 9588 的君正 JZ4730 版本**开始，尝试从原系统加载内核，在内存中启动 Linux，观察第一个用户程序能否运行。
+我们是一个独立社区，目标是让**步步高外语通全系列学习机**跑上 Linux。
+
+欢迎在官网查看 9388、9588、9688、H1、H2、H3 的移植进展，按机型浏览应用和游戏。
 
 **[访问官网](https://bbklinux.github.io/)**　·　[移植计划](https://bbklinux.github.io/#devices)　·　[提交真机记录](https://github.com/BBKLinux/bbklinux.github.io/issues/new?template=device.yml)　·　[支持项目](https://bbklinux.github.io/#support)
 
-### 手边有一台 9588？
+### 手边有一台步步高学习机？
 
-同一型号有 JZ4720、JZ4730 和 JZ4740 三种主控。先[识别设备和芯片](https://github.com/HelloClyde/BBK9588-bda-sdk/blob/main/docs/verified/hardware_detection_api.md)，再对照相应的测试说明。反馈时请注明机型、主控、系统版本和最后一屏的内容。
+欢迎分享真机测试记录。请注明机型、主控（如 JZ4720、JZ4730 或 JZ4740）、系统版本和最后一屏的内容。使用 9588 的朋友可以参考[设备和芯片识别说明](https://github.com/HelloClyde/BBK9588-bda-sdk/blob/main/docs/verified/hardware_detection_api.md)。
 
 ### 相关开发工具
 
@@ -20,4 +22,4 @@
 
 ---
 
-**[BBK Linux in English](https://bbklinux.github.io/?lang=en)** · An independent community effort to bring Linux to BBK learning handhelds, starting with the JZ4730 variant of the 9588. Unaffiliated with BBK.
+**[BBK Linux in English](https://bbklinux.github.io/?lang=en)** · An independent community effort to bring Linux to the entire BBK Waiyutong (外语通) series. Unaffiliated with BBK.
